@@ -1,0 +1,12 @@
+docling
+transformers
+langgraph
+langchain
+uvicorn
+fastapi
+json5
+python-dotenv
+pymongo
+pydantic
+pillow
+groq
